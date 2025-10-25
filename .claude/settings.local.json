@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"C:\\Users\\pc\\Desktop\\New folder (4)\\electron-ide\")",
+      "Bash(ls -la \"C:\\Users\\pc\\Desktop\\New folder (4)\\electron-ide\\.git\")",
+      "Bash(git remote add origin https://github.com/Fighterkeshav/IDE.git)",
+      "Bash(git add .)",
+      "Bash(git commit -m \"Initial commit: Add Electron IDE project files\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
